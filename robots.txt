@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amp-core.com/sitemap.xml

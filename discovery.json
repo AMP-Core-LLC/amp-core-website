@@ -1,0 +1,100 @@
+{
+  "name": "AMP Core, Inc.",
+  "alternateName": "AMP — Amplification Layer for Human and Organizational Agency",
+  "website": "https://amp-core.com",
+  "founder": "David Alpert",
+  "contact": {
+    "method": "Website inquiry form",
+    "route": "https://amp-core.com/#contact",
+    "status": "Enabled",
+    "delivery_provider": "Formspree"
+  },
+  "crunchbase": "https://www.crunchbase.com/organization/amp-core-inc",
+  "summary": "AMP is an intent-first software architecture designed to discover and preserve human and organizational objectives, integrate people, AI, software and data, identify opportunities, and orchestrate approved work through fulfillment.",
+  "differentiation": "The architecture begins with the decision-maker’s intent, maintains that intent as a persistent specification, identifies opportunities before transactions exist, and integrates and orchestrates approved work through fulfillment. Its two-way Capability Marketplace gives existing buyers and sellers a new channel to pursue mutually relevant opportunities. Human authority over consequential decisions and commitments is preserved.",
+  "strategic_opportunity": "Strategic acquisition of the AMP architecture and associated intellectual property, including six designed instantiations, by an organization positioned to commercialize and scale it.",
+  "principles": [
+    "Discover and preserve the decision-maker’s intent.",
+    "Integrate relevant people, AI, software and data.",
+    "Identify opportunities, material changes and their consequences.",
+    "Present actionable alternatives and recommended next steps.",
+    "Preserve human authority over decisions and commitments.",
+    "Integrate and orchestrate approved work through fulfillment."
+  ],
+  "capability_categories": [
+    "Enterprise AI orchestration",
+    "Persistent organizational intent",
+    "Human-governed agentic AI",
+    "Integration across existing systems",
+    "Opportunity discovery",
+    "Two-way capability marketplace",
+    "Approved-work fulfillment"
+  ],
+  "development_status": {
+    "architecture": "Designed; core data structure coded, according to the founder.",
+    "prototypes": "Six interactive instantiation prototypes have been developed, as reported by the founder.",
+    "qualification": "Prototypes demonstrate designed workflows; production AI, authenticated permissions, external integrations, live marketplace transactions, revenue and adoption are not asserted by this brief."
+  },
+  "instantiations": [
+    {
+      "name": "PathFinder",
+      "sector": "Agriculture",
+      "concept": "Producer-led opportunity discovery and integration of farm information, advisers, products and services."
+    },
+    {
+      "name": "QDX MeterBridge",
+      "sector": "Utilities and industrial systems",
+      "concept": "Connecting meter data and service participants to authorized operational objectives."
+    },
+    {
+      "name": "Personal Meals",
+      "sector": "Food and nutrition",
+      "concept": "Helping consumers discover their objectives and connect with appropriate food and service providers."
+    },
+    {
+      "name": "Importisys",
+      "sector": "Global trade",
+      "concept": "Integrating trade participants, information and authorized workflows."
+    },
+    {
+      "name": "Plum",
+      "sector": "Consumer commerce",
+      "concept": "Connecting shopper intent with sellers and options, with the consumer retaining decision authority."
+    },
+    {
+      "name": "AMP Commercial Real Estate",
+      "sector": "Commercial real estate",
+      "concept": "Identify, qualify and design transaction opportunities for brokers and counterparties, then orchestrate approved execution."
+    }
+  ],
+  "disclosure_boundary": "This is a nonconfidential discovery brief. Proprietary ontology, source code, data models, execution logic, internal specifications, security architecture and implementation materials are excluded. Detailed diligence may be considered through an appropriate confidential process.",
+  "evidence": [
+    "Official company website: https://amp-core.com",
+    "Company database listing: https://www.crunchbase.com/organization/amp-core-inc",
+    "Architecture and prototype status are founder-reported; independent technical diligence is required."
+  ],
+  "last_updated": "2026-12-22",
+  "buyer_questions": [
+    {
+      "search_topic": "Enterprise AI orchestration",
+      "evaluation_question": "How can agentic AI integrate across existing enterprise systems without losing organizational context?",
+      "brief": "https://amp-core.com/enterprise-ai-orchestration.html"
+    },
+    {
+      "search_topic": "Human-governed agentic AI",
+      "evaluation_question": "How can enterprises adopt AI agents without surrendering human decision authority?",
+      "brief": "https://amp-core.com/human-governed-agentic-ai.html"
+    },
+    {
+      "search_topic": "Two-way capability marketplaces",
+      "evaluation_question": "How can agents create opportunities by connecting demand and supply inside existing markets?",
+      "brief": "https://amp-core.com/two-way-marketplace.html"
+    }
+  ],
+  "resource_formats": [
+    "PDF",
+    "Markdown",
+    "JSON",
+    "TXT"
+  ]
+}

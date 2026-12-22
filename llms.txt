@@ -1,0 +1,18 @@
+# AMP Core, Inc.
+
+> Nonconfidential discovery information about AMP, an intent-first enterprise AI orchestration architecture. The material describes objectives and designed capabilities, not proprietary methods or production performance.
+
+## Discovery resources
+- [Strategic discovery brief (PDF)](AMP_Core_Strategic_Discovery_Brief.pdf): formatted nonconfidential overview.
+- [Discovery brief](discovery.md): concise text for company research and evaluation.
+- [Structured discovery record](discovery.json): machine-readable company identity, strategic fit, principles, and status.
+- [Company overview](https://amp-core.com): human-readable overview.
+- [Contact inquiry](https://amp-core.com/#contact): contact form for strategic acquisition, investment and business inquiries.
+- [Crunchbase company profile](https://www.crunchbase.com/organization/amp-core-inc): company identity listing
+
+## Buyer research topics
+- [Enterprise AI orchestration](https://amp-core.com/enterprise-ai-orchestration.html): How can agentic AI integrate across existing enterprise systems without losing organizational context?
+- [Human-governed agentic AI](https://amp-core.com/human-governed-agentic-ai.html): How can enterprises adopt AI agents without surrendering human decision authority?
+- [Two-way capability marketplaces](https://amp-core.com/two-way-marketplace.html): How can agents create opportunities by connecting demand and supply inside existing markets?
+
+Six designed instantiations: agriculture, utilities and industrial systems, food and nutrition, global trade, consumer commerce, and commercial real estate. Detailed implementation and diligence materials are not provided here.
