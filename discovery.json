@@ -95,5 +95,36 @@
     "Markdown",
     "JSON",
     "TXT"
-  ]
+  ],
+  "founder_profile": {
+    "name": "David J. Alpert",
+    "role": "Architect + Founder | AMP Core, Inc.",
+    "url": "https://amp-core.com/#founder",
+    "image": "https://amp-core.com/david-alpert.jpg",
+    "profile": [
+      "David Alpert brings more than 50 years of entrepreneurial and operating experience across sales, product design, marketing, manufacturing and global supply chains, spanning apparel, consumer products, industrial products, food and agriculture.",
+      "His career has been grounded in a fundamental principle: understanding what people want to achieve and designing products, businesses and systems to serve them.",
+      "AMP is the culmination of that experience. Alpert conceived the architecture to invert the traditional relationship between people and technology, placing human and organizational intent at the center of how people, AI, software, data and markets are integrated and orchestrated.",
+      "His focus today is as an architect, creator and advisor, enabling an organization with the resources and capabilities to commercialize AMP across industries."
+    ],
+    "perspectives": [
+      {
+        "title": "Staying in the Room",
+        "date": "2026-07-27",
+        "url": "https://davidalpert770129.substack.com/p/staying-in-the-room"
+      }
+    ]
+  },
+  "socratic_learning_framework": {
+    "title": "Socrates: A Mentor, Not a Chatbot",
+    "description": [
+      "Most AI applications begin with a question from the user. AMP begins by asking questions of the decision-maker.",
+      "The Socratic Learning Framework is designed to discover what a person or organization wants to achieve, why it matters, and what resources, priorities, constraints and commitments must be considered.",
+      "Through an evolving dialogue, Socrates helps the decision-maker explore possibilities, recognize opportunities, examine consequences and clarify intent. Confirmed intent becomes a persistent, evolving specification that guides the integration and orchestration of people, AI, software, data, products and services.",
+      "The decision-maker retains authority over decisions and commitments.",
+      "This framework is currently undergoing implementation and validation. Its purpose extends beyond generating answers to amplifying human and organizational agency."
+    ],
+    "url": "https://amp-core.com/#architecture",
+    "status": "Implementation and validation in progress; public interactive Socratic roadmap remains withdrawn."
+  }
 }

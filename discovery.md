@@ -16,6 +16,30 @@ AMP is an intent-first software architecture designed to discover and preserve h
 
 The architecture begins with the decision-maker’s intent, maintains that intent as a persistent specification, identifies opportunities before transactions exist, and integrates and orchestrates approved work through fulfillment. Its two-way Capability Marketplace gives existing buyers and sellers a new channel to pursue mutually relevant opportunities. Human authority over consequential decisions and commitments is preserved.
 
+## Socratic Learning Framework: Socrates: A Mentor, Not a Chatbot
+
+Most AI applications begin with a question from the user. AMP begins by asking questions of the decision-maker.
+
+The Socratic Learning Framework is designed to discover what a person or organization wants to achieve, why it matters, and what resources, priorities, constraints and commitments must be considered.
+
+Through an evolving dialogue, Socrates helps the decision-maker explore possibilities, recognize opportunities, examine consequences and clarify intent. Confirmed intent becomes a persistent, evolving specification that guides the integration and orchestration of people, AI, software, data, products and services.
+
+The decision-maker retains authority over decisions and commitments.
+
+This framework is currently undergoing implementation and validation. Its purpose extends beyond generating answers to amplifying human and organizational agency.
+
+## David J. Alpert, Architect + Founder
+
+David Alpert brings more than 50 years of entrepreneurial and operating experience across sales, product design, marketing, manufacturing and global supply chains, spanning apparel, consumer products, industrial products, food and agriculture.
+
+His career has been grounded in a fundamental principle: understanding what people want to achieve and designing products, businesses and systems to serve them.
+
+AMP is the culmination of that experience. Alpert conceived the architecture to invert the traditional relationship between people and technology, placing human and organizational intent at the center of how people, AI, software, data and markets are integrated and orchestrated.
+
+His focus today is as an architect, creator and advisor, enabling an organization with the resources and capabilities to commercialize AMP across industries.
+
+[Founder profile](https://amp-core.com/#founder) | [Staying in the Room](https://davidalpert770129.substack.com/p/staying-in-the-room) | July 27, 2026
+
 ## Strategic opportunity
 
 Strategic acquisition of the AMP architecture and associated intellectual property, including six designed instantiations, by an organization positioned to commercialize and scale it.

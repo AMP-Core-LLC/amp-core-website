@@ -10,6 +10,9 @@
 - [Strategic inquiry](https://amp-core.com/#strategicInquiry): prepare an email draft for strategic acquisition discussions; visitors send it themselves.
 - [Crunchbase company profile](https://www.crunchbase.com/organization/amp-core-inc): company identity listing
 
+- [Architect and founder](https://amp-core.com/#founder): David J. Alpert’s approved profile and perspectives.
+- [Socratic Learning Framework](https://amp-core.com/#architecture): intended mentor behavior and validation boundaries.
+
 ## Buyer research topics
 - [Enterprise AI orchestration](https://amp-core.com/enterprise-ai-orchestration.html): How can agentic AI integrate across existing enterprise systems without losing organizational context?
 - [Human-governed agentic AI](https://amp-core.com/human-governed-agentic-ai.html): How can enterprises adopt AI agents without surrendering human decision authority?
