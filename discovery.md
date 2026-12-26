@@ -38,7 +38,7 @@ AMP is the culmination of that experience. Alpert conceived the architecture to 
 
 His focus today is as an architect, creator and advisor, enabling an organization with the resources and capabilities to commercialize AMP across industries.
 
-[Founder profile](https://amp-core.com/#founder) | [Staying in the Room](https://davidalpert770129.substack.com/p/staying-in-the-room) | July 27, 2026
+[Founder profile](https://amp-core.com/#founder) | [LinkedIn profile](https://www.linkedin.com/in/davidjalpert) | [Staying in the Room](https://davidalpert770129.substack.com/p/staying-in-the-room) | July 27, 2026
 
 ## Strategic opportunity
 
