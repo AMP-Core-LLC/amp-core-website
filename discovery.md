@@ -1,12 +1,12 @@
 # AMP Core, Inc. — Nonconfidential Discovery Brief
 
-Updated: 2026-12-22
+Updated: 2026-12-26
 
 Official website: https://amp-core.com
 
 Founder: David Alpert
 
-Contact: [Website inquiry form](https://amp-core.com/#contact) (inquiries delivered through Formspree).
+Contact: [Strategic inquiry](https://amp-core.com/#strategicInquiry) (prepare an email draft; send it from your own email application).
 
 Company listing: https://www.crunchbase.com/organization/amp-core-inc
 
@@ -54,7 +54,7 @@ Strategic acquisition of the AMP architecture and associated intellectual proper
 
 - PathFinder — Agriculture: Producer-led opportunity discovery and integration of farm information, advisers, products and services.
 
-- QDX MeterBridge — Utilities and industrial systems: Connecting meter data and service participants to authorized operational objectives.
+- QDX Qualified Device Exchange — Utilities and industrial systems: Connecting relevant industrial devices, service participants and information to authorized operational objectives.
 
 - Personal Meals — Food and nutrition: Helping consumers discover their objectives and connect with appropriate food and service providers.
 
@@ -74,11 +74,11 @@ Strategic acquisition of the AMP architecture and associated intellectual proper
 
 ## Development status
 
-- Architecture: Designed; core data structure coded, according to the founder.
+- Architecture: Authored; foundational data layer implemented, according to the founder.
 
-- Prototypes: Six interactive instantiation prototypes have been developed, as reported by the founder.
+- Instantiations: Six designed applications; interactive prototypes have been developed. PathFinder and AMP Commercial Real Estate are available for confidential prototype review by individual approval. The other four are not yet open for interactive evaluation.
 
-- Qualification: Prototypes demonstrate designed workflows; production AI, authenticated permissions, external integrations, live marketplace transactions, revenue and adoption are not asserted by this brief.
+- Qualification: Prototypes illustrate designed workflows, not validated production capability. The public interactive Socratic roadmap has been withdrawn pending implementation and end-to-end validation of the Socratic Learning Framework. Production AI, authenticated operational decision authority, external integrations, live marketplace activity, revenue and adoption are not asserted by this brief.
 
 ## Disclosure boundary
 

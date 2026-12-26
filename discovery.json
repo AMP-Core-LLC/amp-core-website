@@ -4,10 +4,9 @@
   "website": "https://amp-core.com",
   "founder": "David Alpert",
   "contact": {
-    "method": "Website inquiry form",
-    "route": "https://amp-core.com/#contact",
-    "status": "Enabled",
-    "delivery_provider": "Formspree"
+    "method": "Strategic inquiry email-draft preparation",
+    "route": "https://amp-core.com/#strategicInquiry",
+    "status": "Enabled for draft preparation; visitor sends using their own email application"
   },
   "crunchbase": "https://www.crunchbase.com/organization/amp-core-inc",
   "summary": "AMP is an intent-first software architecture designed to discover and preserve human and organizational objectives, integrate people, AI, software and data, identify opportunities, and orchestrate approved work through fulfillment.",
@@ -31,9 +30,9 @@
     "Approved-work fulfillment"
   ],
   "development_status": {
-    "architecture": "Designed; core data structure coded, according to the founder.",
-    "prototypes": "Six interactive instantiation prototypes have been developed, as reported by the founder.",
-    "qualification": "Prototypes demonstrate designed workflows; production AI, authenticated permissions, external integrations, live marketplace transactions, revenue and adoption are not asserted by this brief."
+    "architecture": "Authored; foundational data layer implemented, according to the founder.",
+    "prototypes": "Six designed applications; interactive prototypes have been developed. PathFinder and AMP Commercial Real Estate are available for confidential prototype review by individual approval. The other four are not yet open for interactive evaluation.",
+    "qualification": "Prototypes illustrate designed workflows, not validated production capability. The public interactive Socratic roadmap has been withdrawn pending implementation and end-to-end validation of the Socratic Learning Framework. Production AI, authenticated operational decision authority, external integrations, live marketplace activity, revenue and adoption are not asserted by this brief."
   },
   "instantiations": [
     {
@@ -42,9 +41,9 @@
       "concept": "Producer-led opportunity discovery and integration of farm information, advisers, products and services."
     },
     {
-      "name": "QDX MeterBridge",
+      "name": "QDX Qualified Device Exchange",
       "sector": "Utilities and industrial systems",
-      "concept": "Connecting meter data and service participants to authorized operational objectives."
+      "concept": "Connecting relevant industrial devices, service participants and information to authorized operational objectives."
     },
     {
       "name": "Personal Meals",
@@ -73,7 +72,7 @@
     "Company database listing: https://www.crunchbase.com/organization/amp-core-inc",
     "Architecture and prototype status are founder-reported; independent technical diligence is required."
   ],
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-26",
   "buyer_questions": [
     {
       "search_topic": "Enterprise AI orchestration",
