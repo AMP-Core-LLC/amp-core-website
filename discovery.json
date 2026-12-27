@@ -1,6 +1,6 @@
 {
   "name": "AMP Core, Inc.",
-  "alternateName": "AMP — Amplification Layer for Human and Organizational Agency",
+  "alternateName": "AMP, the Amplification Layer for Human and Organizational Agency",
   "website": "https://amp-core.com",
   "founder": "David Alpert",
   "contact": {
@@ -9,11 +9,11 @@
     "status": "Enabled for draft preparation; visitor sends using their own email application"
   },
   "crunchbase": "https://www.crunchbase.com/organization/amp-core-inc",
-  "summary": "AMP is an intent-first software architecture designed to discover and preserve human and organizational objectives, integrate people, AI, software and data, identify opportunities, and orchestrate approved work through fulfillment.",
-  "differentiation": "The architecture begins with the decision-maker’s intent, maintains that intent as a persistent specification, identifies opportunities before transactions exist, and integrates and orchestrates approved work through fulfillment. Its two-way Capability Marketplace gives existing buyers and sellers a new channel to pursue mutually relevant opportunities. Human authority over consequential decisions and commitments is preserved.",
-  "strategic_opportunity": "Strategic acquisition of the AMP architecture and associated intellectual property, including six designed instantiations, by an organization positioned to commercialize and scale it.",
+  "summary": "AMP is a domain-independent, intent-first architecture designed to translate contextual knowledge and human intent into functional software and achievable outcomes. It discovers and preserves the decision-maker's goal, identifies opportunities, and integrates and orchestrates people, AI, software and data through approved fulfillment.",
+  "differentiation": "AMP begins before a task or transaction exists. Confirmed intent becomes a persistent specification, guiding opportunity discovery, alternatives, integration and orchestration through fulfillment. Human authority over decisions and commitments is preserved. A shared architecture and orchestration ontology serve as a reusable instantiation harness across domains.",
+  "strategic_opportunity": "Strategic acquisition of the AMP architecture and associated intellectual property, including six designed instantiations, by one organization positioned to commercialize and scale the architecture across domains.",
   "principles": [
-    "Discover and preserve the decision-maker’s intent.",
+    "Discover and define the decision-maker's goal, and preserve their confirmed intent.",
     "Integrate relevant people, AI, software and data.",
     "Identify opportunities, material changes and their consequences.",
     "Present actionable alternatives and recommended next steps.",
@@ -27,52 +27,71 @@
     "Integration across existing systems",
     "Opportunity discovery",
     "Two-way capability marketplace",
-    "Approved-work fulfillment"
+    "Approved-work fulfillment",
+    "Reusable instantiation harness",
+    "Domain-expert-led software prototyping",
+    "Human-directed learning and exploration",
+    "Transaction origination"
   ],
   "development_status": {
-    "architecture": "Authored; foundational data layer implemented, according to the founder.",
-    "prototypes": "Six designed applications; interactive prototypes have been developed. PathFinder and AMP Commercial Real Estate are available for confidential prototype review by individual approval. The other four are not yet open for interactive evaluation.",
-    "qualification": "Prototypes illustrate designed workflows, not validated production capability. The public interactive Socratic roadmap has been withdrawn pending implementation and end-to-end validation of the Socratic Learning Framework. Production AI, authenticated operational decision authority, external integrations, live marketplace activity, revenue and adoption are not asserted by this brief."
+    "architecture": "Architecture and orchestration ontology authored; foundational data layer implemented (Core v0.3.0).",
+    "foundational_verification": {
+      "date": "2026-12-25",
+      "core_version": "0.3.0",
+      "implemented_database_migrations": 10,
+      "passing_test_files": 8,
+      "named_passing_checks": 77,
+      "environment": "Disposable test environment; core service foundation and protected journal verification completed on synthetic fixtures.",
+      "scope": "Foundational governance, provenance, human authority and isolation checks."
+    },
+    "prototypes": "Six designed instantiations. PathFinder and AMP Commercial Real Estate are available for individually approved confidential prototype review. Four other designs are at concept stage.",
+    "qualification": "Current proof-build priorities: protected model integration and behavioral conformance of the Socratic Learning Framework; end-to-end validation of persistent intent, provenance, human authorization, agent execution and fulfillment. Production AI, authenticated operational decision authority, external integrations and live marketplace activity are subsequent implementation milestones."
   },
   "instantiations": [
     {
       "name": "PathFinder",
       "sector": "Agriculture",
-      "concept": "Producer-led opportunity discovery and integration of farm information, advisers, products and services."
+      "concept": "Producer-led opportunity discovery and integration of farm information, advisers, products and services.",
+      "review_status": "Confidential prototype review by individual approval"
     },
     {
       "name": "QDX Qualified Device Exchange",
       "sector": "Utilities and industrial systems",
-      "concept": "Connecting relevant industrial devices, service participants and information to authorized operational objectives."
+      "concept": "Connecting relevant industrial devices, service participants and information to authorized operational objectives.",
+      "review_status": "Designed concept"
     },
     {
       "name": "Personal Meals",
       "sector": "Food and nutrition",
-      "concept": "Helping consumers discover their objectives and connect with appropriate food and service providers."
+      "concept": "Helping consumers discover their objectives and connect with appropriate food and service providers.",
+      "review_status": "Designed concept"
     },
     {
       "name": "Importisys",
       "sector": "Global trade",
-      "concept": "Integrating trade participants, information and authorized workflows."
+      "concept": "Integrating trade participants, information and authorized workflows.",
+      "review_status": "Designed concept"
     },
     {
       "name": "Plum",
-      "sector": "Consumer commerce",
-      "concept": "Connecting shopper intent with sellers and options, with the consumer retaining decision authority."
+      "sector": "Buyer-to-factory commerce",
+      "concept": "Connect buyers directly with manufacturers across consumer product categories, compare alternatives and orchestrate approved fulfillment.",
+      "review_status": "Designed concept"
     },
     {
       "name": "AMP Commercial Real Estate",
       "sector": "Commercial real estate",
-      "concept": "Identify, qualify and design transaction opportunities for brokers and counterparties, then orchestrate approved execution."
+      "concept": "Identify, qualify and design transaction opportunities for brokers and counterparties, then orchestrate approved execution.",
+      "review_status": "Confidential prototype review by individual approval"
     }
   ],
-  "disclosure_boundary": "This is a nonconfidential discovery brief. Proprietary ontology, source code, data models, execution logic, internal specifications, security architecture and implementation materials are excluded. Detailed diligence may be considered through an appropriate confidential process.",
+  "disclosure_boundary": "Nonconfidential strategic discovery materials. Qualified acquirers may request confidential review of the architecture, ontology, source code, data models, implementation materials and intellectual property.",
   "evidence": [
     "Official company website: https://amp-core.com",
     "Company database listing: https://www.crunchbase.com/organization/amp-core-inc",
-    "Architecture and prototype status are founder-reported; independent technical diligence is required."
+    "Recorded foundational verification: Core v0.3.0, December 25, 2026 test environment."
   ],
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "buyer_questions": [
     {
       "search_topic": "Enterprise AI orchestration",
@@ -102,10 +121,10 @@
     "url": "https://amp-core.com/#founder",
     "image": "https://amp-core.com/david-alpert.jpg",
     "profile": [
-      "David Alpert brings more than 50 years of entrepreneurial and operating experience across sales, product design, marketing, manufacturing and global supply chains, spanning apparel, consumer products, industrial products, food and agriculture.",
-      "His career has been grounded in a fundamental principle: understanding what people want to achieve and designing products, businesses and systems to serve them.",
-      "AMP is the culmination of that experience. Alpert conceived the architecture to invert the traditional relationship between people and technology, placing human and organizational intent at the center of how people, AI, software, data and markets are integrated and orchestrated.",
-      "His focus today is as an architect, creator and advisor, enabling an organization with the resources and capabilities to commercialize AMP across industries."
+      "David Alpert brings more than 50 years of entrepreneurial and operating experience. His experience encompasses sales, marketing, product development, manufacturing and supply chains on a global scale across multiple verticals, including apparel, consumer products, industrial products, food and agriculture.",
+      "Over the past decade, he has applied his experience to agri-food system transformation in cooperation with Farm Journal and other groups.",
+      "His career has been grounded in a fundamental principle: understanding what people want to achieve and designing products, businesses and systems that serve them.",
+      "Alpert drew on the Socratic tradition, decades of entrepreneurial discovery and artificial intelligence in conceiving AMP’s domain-independent architecture and orchestration ontology."
     ],
     "perspectives": [
       {
@@ -114,7 +133,9 @@
         "url": "https://davidalpert770129.substack.com/p/staying-in-the-room"
       }
     ],
-    "linkedin": "https://www.linkedin.com/in/davidjalpert"
+    "linkedin": "https://www.linkedin.com/in/davidjalpert",
+    "origins_url": "https://amp-core.com/#founder",
+    "historical_influence_source": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0032.tlg002.perseus-eng2:4.7/"
   },
   "socratic_learning_framework": {
     "title": "Socrates: A Mentor, Not a Chatbot",
@@ -123,9 +144,82 @@
       "The Socratic Learning Framework is designed to discover what a person or organization wants to achieve, why it matters, and what resources, priorities, constraints and commitments must be considered.",
       "Through an evolving dialogue, Socrates helps the decision-maker explore possibilities, recognize opportunities, examine consequences and clarify intent. Confirmed intent becomes a persistent, evolving specification that guides the integration and orchestration of people, AI, software, data, products and services.",
       "The decision-maker retains authority over decisions and commitments.",
-      "This framework is currently undergoing implementation and validation. Its purpose extends beyond generating answers to amplifying human and organizational agency."
+      "Its purpose extends beyond generating answers to amplifying human and organizational agency."
     ],
     "url": "https://amp-core.com/#architecture",
-    "status": "Implementation and validation in progress; public interactive Socratic roadmap remains withdrawn."
-  }
+    "status": "Implementation and end-to-end validation are current proof-build priorities."
+  },
+  "three_opportunities": [
+    {
+      "title": "Apply intelligence to purpose",
+      "description": "AI has democratized access to intelligence. AMP is designed to democratize the ability to turn contextual knowledge and human intent into functional software and achievable outcomes."
+    },
+    {
+      "title": "Change how software is created",
+      "description": "Enable people with relevant domain expertise to create functional prototypes without being software engineers. Engineering shifts toward quality control, validation and production readiness."
+    },
+    {
+      "title": "Create economic opportunity",
+      "description": "Discover qualified opportunities before transactions exist, present alternatives, and integrate and orchestrate approved outcomes. In commerce, the market competes to meet buyer intent rather than merely competing for attention."
+    }
+  ],
+  "human_potential": "The same intent-first framework is designed to give people, including neurodivergent individuals, greater agency to explore, learn and create on their own terms, at their own pace, rather than requiring conformity to a single process.",
+  "instantiation_harness": {
+    "foundation": "Six principles establish the foundation of AMP's domain-independent architecture and govern every instantiation.",
+    "constant": "The architecture and orchestration ontology serve as a reusable instantiation harness.",
+    "variable": "Contextual knowledge, conditions and nuances of each domain inform its application. Domain intelligence and operational functionality change; the governing architecture does not.",
+    "development": "AMP is designed to give people who understand a domain the ability to create software without being software engineers. The architecture transforms the domain expertise they provide into a functional prototype. Engineering shifts from designing software from the ground up to quality control, validation and production readiness.",
+    "economics": "The approach reduces the investment required to create domain-specific prototypes by reusing the architectural foundation.",
+    "evidence": "AMP was designed by an entrepreneur, not a software engineer. The six designed instantiations illustrate how one architecture can be applied to distinctly different domains."
+  },
+  "strategic_acquirer_fit": [
+    {
+      "category": "Payments and financial networks",
+      "value": "Move upstream from processing payments to originating buyer-approved, qualified multi-merchant transactions; merchant growth, eligible payment volume and service revenue.",
+      "strategic_fit": "A payment network can apply existing transaction rails, merchants, underwriting and distribution to discovering buyer intent, originating qualified transactions and governing multi-merchant fulfillment."
+    },
+    {
+      "category": "Enterprise software and data platforms",
+      "value": "Apply persistent customer intent across existing systems; identify new opportunities and create reusable domain-specific workflows.",
+      "strategic_fit": "Enterprise software and data companies can apply existing systems of record, customer relationships, data and engineering through AMP's governing layer for persistent intent and authorized cross-system action. Domain experts can create new applications across the installed ecosystem."
+    },
+    {
+      "category": "AI infrastructure and platforms",
+      "value": "Give intelligence domain context and human-directed application, extending the use of existing model, compute and platform capabilities.",
+      "strategic_fit": "AI infrastructure companies can apply models, compute and agent tooling through AMP’s architecture to turn contextual expertise into functional prototypes and human-directed outcomes."
+    },
+    {
+      "category": "Consulting and implementation",
+      "value": "Give domain specialists a reusable foundation for functional prototypes; concentrate engineering on quality, integration, security and production validation.",
+      "strategic_fit": "Consultancies can apply industry expertise, integration teams and client relationships through a repeatable, client-led application design process. Engineering focuses on client-specific quality, integration and production readiness."
+    },
+    {
+      "category": "Venture platforms",
+      "value": "Use a common architectural foundation to explore and develop domain-specific applications across portfolio opportunities.",
+      "strategic_fit": "Venture platforms and operating-company investors can apply capital, networks and domain expertise through shared infrastructure for developing and commercializing applications across operating companies."
+    },
+    {
+      "category": "Human-centered family offices",
+      "value": "Enable purpose-led exploration, learning and creation on the individual's terms, including people whose ways of learning differ from conventional systems.",
+      "strategic_fit": "Human-centered family offices can bring trusted relationships, educational resources and domain specialists to an architecture designed around the individual's own intent, supporting individualized exploration, learning and creation."
+    }
+  ],
+  "illustrative_industry_applications": [
+    {
+      "category": "B2B media & communications",
+      "strategic_fit": "An industry information or communications ecosystem can apply its audience relationships, contextual knowledge and services through the reusable harness to discover qualified opportunities."
+    },
+    {
+      "category": "Commerce, logistics & fulfillment",
+      "strategic_fit": "A commerce or logistics ecosystem can apply its existing supply, distribution and fulfillment resources through the common architecture to connect buyer objectives, approval and multi-party execution."
+    },
+    {
+      "category": "Professional & advisory services",
+      "strategic_fit": "Professional services specialists can use their domain knowledge to inform an instantiation that discovers and fulfills opportunities; engineering validates the implementation."
+    },
+    {
+      "category": "Industry ecosystems & distribution",
+      "strategic_fit": "An industry ecosystem can bring domain knowledge, data, suppliers and services into an instantiation that supports participating operators' individual goals."
+    }
+  ]
 }
