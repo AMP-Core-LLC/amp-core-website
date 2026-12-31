@@ -9,9 +9,9 @@
     "status": "Enabled for draft preparation; visitor sends using their own email application"
   },
   "crunchbase": "https://www.crunchbase.com/organization/amp-core-inc",
-  "summary": "AMP is a domain-independent, intent-first architecture designed to translate contextual knowledge and human intent into functional software and achievable outcomes. It discovers and preserves the decision-maker's goal, identifies opportunities, and integrates and orchestrates people, AI, software and data through approved fulfillment.",
+  "summary": "AMP is the Amplification Layer for Human and Organizational Agency. AI has democratized access to knowledge. AMP provides a reusable architecture to discover and preserve the decision-maker’s intent, identify and create economic opportunities, and integrate and orchestrate the people, AI, software and data required to fulfill approved objectives.",
   "differentiation": "AMP begins before a task or transaction exists. Confirmed intent becomes a persistent specification, guiding opportunity discovery, alternatives, integration and orchestration through fulfillment. Human authority over decisions and commitments is preserved. A shared architecture and orchestration ontology serve as a reusable instantiation harness across domains.",
-  "strategic_opportunity": "Strategic acquisition of the AMP architecture and associated intellectual property, including six designed instantiations, by one organization positioned to commercialize and scale the architecture across domains.",
+  "strategic_opportunity": "Two strategic paths are being evaluated: acquisition of AMP Core’s common architecture, orchestration ontology, associated intellectual property and designed instantiations in a single transaction; or exclusive licenses or acquisitions of clearly defined domain-specific rights. Under the licensing alternative, ownership of the common architecture remains with AMP Core, and field-of-use boundaries, rights to enhancements and cross-domain interoperability would be defined to avoid conflicting exclusivity.",
   "principles": [
     "Discover and define the decision-maker's goal, and preserve their confirmed intent.",
     "Integrate relevant people, AI, software and data.",
@@ -63,7 +63,7 @@
     {
       "name": "Personal Meals",
       "sector": "Food and nutrition",
-      "concept": "Helping consumers discover their objectives and connect with appropriate food and service providers.",
+      "concept": "Personal food and nutrition objectives, relevant alternatives and approved service fulfillment, including food-as-medicine applications where appropriate.",
       "review_status": "Designed concept"
     },
     {
@@ -81,21 +81,21 @@
     {
       "name": "AMP Commercial Real Estate",
       "sector": "Commercial real estate",
-      "concept": "Identify, qualify and design transaction opportunities for brokers and counterparties, then orchestrate approved execution.",
+      "concept": "Broker and client-led opportunity creation and qualification before a transaction exists, transaction design and approved integration and orchestration through execution.",
       "review_status": "Confidential prototype review by individual approval"
     }
   ],
-  "disclosure_boundary": "Nonconfidential strategic discovery materials. Qualified acquirers may request confidential review of the architecture, ontology, source code, data models, implementation materials and intellectual property.",
+  "disclosure_boundary": "Nonconfidential strategic discovery materials. Qualified acquirers and category licensees may request confidential review of relevant architecture, ontology, source code, data models, implementation materials and intellectual property.",
   "evidence": [
     "Official company website: https://amp-core.com",
     "Company database listing: https://www.crunchbase.com/organization/amp-core-inc",
     "Recorded foundational verification: Core v0.3.0, December 25, 2026 test environment."
   ],
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-31",
   "buyer_questions": [
     {
       "search_topic": "Enterprise AI orchestration",
-      "evaluation_question": "How can agentic AI integrate across existing enterprise systems without losing organizational context?",
+      "evaluation_question": "How can enterprises move from predetermined workflows to intent-directed systems while integrating existing capabilities where useful?",
       "brief": "https://amp-core.com/enterprise-ai-orchestration.html"
     },
     {
@@ -151,16 +151,16 @@
   },
   "three_opportunities": [
     {
-      "title": "Apply intelligence to purpose",
-      "description": "AI has democratized access to intelligence. AMP is designed to democratize the ability to turn contextual knowledge and human intent into functional software and achievable outcomes."
+      "title": "Human and organizational agency",
+      "description": "AI has democratized access to knowledge. AMP is designed to translate the decision-maker’s own intent into achievable outcomes, under their authority."
     },
     {
-      "title": "Change how software is created",
-      "description": "Enable people with relevant domain expertise to create functional prototypes without being software engineers. Engineering shifts toward quality control, validation and production readiness."
+      "title": "Buyer-directed commerce",
+      "description": "Commerce is transitioning from seller-directed to buyer-directed. Discover and qualify demand before a transaction exists, then connect relevant capabilities with buyer-approved fulfillment."
     },
     {
-      "title": "Create economic opportunity",
-      "description": "Discover qualified opportunities before transactions exist, present alternatives, and integrate and orchestrate approved outcomes. In commerce, the market competes to meet buyer intent rather than merely competing for attention."
+      "title": "Intent-directed enterprise systems",
+      "description": "As software creation becomes faster and less costly, enterprises can dynamically create and adapt functionality around persistent intent rather than organize around predetermined software and workflows."
     }
   ],
   "human_potential": "The same intent-first framework is designed to give people, including neurodivergent individuals, greater agency to explore, learn and create on their own terms, at their own pace, rather than requiring conformity to a single process.",
@@ -174,52 +174,108 @@
   },
   "strategic_acquirer_fit": [
     {
-      "category": "Payments and financial networks",
-      "value": "Move upstream from processing payments to originating buyer-approved, qualified multi-merchant transactions; merchant growth, eligible payment volume and service revenue.",
-      "strategic_fit": "A payment network can apply existing transaction rails, merchants, underwriting and distribution to discovering buyer intent, originating qualified transactions and governing multi-merchant fulfillment."
+      "category": "AI & compute infrastructure",
+      "value": "Broader adoption of AI, repeatable application creation, meaningful model and agent workloads and new sources of infrastructure demand.",
+      "strategic_fit": "A compute, model or AI platform can apply its existing infrastructure and developer ecosystem through a reusable architecture that turns domain knowledge and confirmed intent into functional applications, approved agent work and new workloads. Its strategic value need not depend on preserving incumbent application revenue.",
+      "website": "https://amp-core.com/#strategicPage/aiinfra"
     },
     {
-      "category": "Enterprise software and data platforms",
-      "value": "Apply persistent customer intent across existing systems; identify new opportunities and create reusable domain-specific workflows.",
-      "strategic_fit": "Enterprise software and data companies can apply existing systems of record, customer relationships, data and engineering through AMP's governing layer for persistent intent and authorized cross-system action. Domain experts can create new applications across the installed ecosystem."
+      "category": "Cybersecurity infrastructure",
+      "value": "New opportunities for identity, policy enforcement, security services and secure AI adoption.",
+      "strategic_fit": "Cybersecurity infrastructure providers can apply security, identity, policy and data protection across AMP’s common harness. As applications become easier to create and change, trust and governance become more important, without a need to preserve incumbent productivity or SaaS revenues.",
+      "website": "https://amp-core.com/#strategicPage/security"
     },
     {
-      "category": "AI infrastructure and platforms",
-      "value": "Give intelligence domain context and human-directed application, extending the use of existing model, compute and platform capabilities.",
-      "strategic_fit": "AI infrastructure companies can apply models, compute and agent tooling through AMP’s architecture to turn contextual expertise into functional prototypes and human-directed outcomes."
+      "category": "Data & intelligence infrastructure",
+      "value": "New application creation, data and AI workloads and potential architecture licensing.",
+      "strategic_fit": "Data and intelligence providers can connect trusted data, analytics, AI and existing enterprise relationships to a reusable application harness. The value is in applying intelligence to intent, not preserving a fixed suite of application subscriptions.",
+      "website": "https://amp-core.com/#strategicPage/data"
     },
     {
-      "category": "Consulting and implementation",
-      "value": "Give domain specialists a reusable foundation for functional prototypes; concentrate engineering on quality, integration, security and production validation.",
-      "strategic_fit": "Consultancies can apply industry expertise, integration teams and client relationships through a repeatable, client-led application design process. Engineering focuses on client-specific quality, integration and production readiness."
-    },
-    {
-      "category": "Venture platforms",
-      "value": "Use a common architectural foundation to explore and develop domain-specific applications across portfolio opportunities.",
-      "strategic_fit": "Venture platforms and operating-company investors can apply capital, networks and domain expertise through shared infrastructure for developing and commercializing applications across operating companies."
-    },
-    {
-      "category": "Human-centered family offices",
-      "value": "Enable purpose-led exploration, learning and creation on the individual's terms, including people whose ways of learning differ from conventional systems.",
-      "strategic_fit": "Human-centered family offices can bring trusted relationships, educational resources and domain specialists to an architecture designed around the individual's own intent, supporting individualized exploration, learning and creation."
+      "category": "Payments & financial networks",
+      "value": "New qualified transactions, eligible payment flows, merchant growth, service and licensing revenue and customer value.",
+      "strategic_fit": "A payments or financial network could commercialize AMP Consumer, Personal Meals and Healthcare as a complementary portfolio, while licensing distinct instantiations to qualified category partners if it owns the architecture. AMP Consumer serves the individual and household across life objectives; buyer-directed commerce is one application, not its defining purpose. Personal Meals applies personal nutrition and food objectives, including food-as-medicine where appropriate, and Healthcare applies individual or organizational health-related intent through authorized providers and services. Each domain retains appropriate consent, data, regulatory and professional boundaries.",
+      "website": "https://amp-core.com/#strategicPage/payments"
     }
   ],
   "illustrative_industry_applications": [
     {
+      "category": "Enterprise software & application ecosystems",
+      "strategic_fit": "Enterprise application companies have valuable relationships, domain expertise, systems of record and integration resources. AMP offers a path to reimagine how applications are created and work is organized, even when this changes the incumbent licensing model.",
+      "website": "https://amp-core.com/#strategicPage/legacy"
+    },
+    {
+      "category": "Global consulting & transformation",
+      "strategic_fit": "Consultancies can apply industry expertise, integration teams and client relationships through a repeatable, client-led application design process. Engineering focuses on client-specific quality, integration and production readiness.",
+      "website": "https://amp-core.com/#strategicPage/consulting"
+    },
+    {
+      "category": "Strategic investors & venture platforms",
+      "strategic_fit": "Venture platforms and operating-company investors can apply capital, networks and domain expertise through shared infrastructure for developing and commercializing applications across operating companies.",
+      "website": "https://amp-core.com/#strategicPage/ventures"
+    },
+    {
+      "category": "Human-centered strategic family offices",
+      "strategic_fit": "Human-centered family offices can bring trusted relationships, educational resources and domain specialists to an architecture designed around the individual's own intent, supporting individualized exploration, learning and creation.",
+      "website": "https://amp-core.com/#strategicPage/agency"
+    },
+    {
       "category": "B2B media & communications",
-      "strategic_fit": "An industry information or communications ecosystem can apply its audience relationships, contextual knowledge and services through the reusable harness to discover qualified opportunities."
+      "strategic_fit": "An industry information or communications ecosystem can apply its audience relationships, contextual knowledge and services through the reusable harness to discover qualified opportunities.",
+      "website": "https://amp-core.com/#strategicPage/b2b"
     },
     {
       "category": "Commerce, logistics & fulfillment",
-      "strategic_fit": "A commerce or logistics ecosystem can apply its existing supply, distribution and fulfillment resources through the common architecture to connect buyer objectives, approval and multi-party execution."
-    },
-    {
-      "category": "Professional & advisory services",
-      "strategic_fit": "Professional services specialists can use their domain knowledge to inform an instantiation that discovers and fulfills opportunities; engineering validates the implementation."
+      "strategic_fit": "A commerce or logistics ecosystem can apply its existing supply, distribution and fulfillment resources through the common architecture to connect buyer objectives, approval and multi-party execution.",
+      "website": "https://amp-core.com/#strategicPage/commerce"
     },
     {
       "category": "Industry ecosystems & distribution",
-      "strategic_fit": "An industry ecosystem can bring domain knowledge, data, suppliers and services into an instantiation that supports participating operators' individual goals."
+      "strategic_fit": "An industry ecosystem can bring domain knowledge, data, suppliers and services into an instantiation that supports participating operators' individual goals.",
+      "website": "https://amp-core.com/#strategicPage/vertical"
+    }
+  ],
+  "enterprise_transformation": "The economics of software creation have fundamentally changed. As AI reduces the cost and time required to create domain-specific software, enterprises can move beyond optimizing predetermined workflows and organize work dynamically around persistent intent. Existing software and systems of record remain useful where they serve the objective; the architecture is not dependent on preserving any particular application or software revenue model. Integration, security, governance, validation and production readiness remain essential.",
+  "strategic_transaction_alternatives": [
+    {
+      "path": "Core architecture acquisition",
+      "scope": "Common architecture, orchestration ontology, associated IP and designed instantiations in a single transaction; directly commercialize selected domains and license others."
+    },
+    {
+      "path": "Exclusive category rights",
+      "scope": "Exclusive licenses or acquisitions of clearly defined domain-specific rights; common core ownership retained under licensing alternative. Define field of use, enhancement rights and interoperability to avoid conflicting exclusivity."
+    }
+  ],
+  "payments_portfolio": "A payments or financial network could commercialize AMP Consumer, Personal Meals and Healthcare as a complementary portfolio, while licensing distinct instantiations to qualified category partners if it owns the architecture. AMP Consumer serves the individual and household across life objectives; buyer-directed commerce is one application, not its defining purpose. Personal Meals applies personal nutrition and food objectives, including food-as-medicine where appropriate, and Healthcare applies individual or organizational health-related intent through authorized providers and services. Each domain retains appropriate consent, data, regulatory and professional boundaries.",
+  "intent_and_authority": "Intent and authority remain with the decision-maker. A commercial owner or licensee does not obtain ownership of individuals’ intent, control their decisions, or gain unrestricted access to their information.",
+  "strategic_application_opportunities": [
+    {
+      "category": "Commercial real estate",
+      "value": "Qualified opportunity origination, client-led services and repeatable transaction integration and orchestration.",
+      "strategic_fit": "A commercial real estate services firm can apply its market intelligence, broker network, portfolio and occupier relationships through AMP’s industry-specific orchestration layer. The opportunity is to own the CRE instantiation or obtain exclusive CRE category rights, while using existing software selectively and creating client-specific functionality around intent.",
+      "website": "https://amp-core.com/#strategicPage/services",
+      "status": "Designed instantiation; confidential prototype review by individual approval"
+    },
+    {
+      "category": "AMP Consumer",
+      "value": "Potential personal services, marketplace, integration and eligible payments opportunities.",
+      "strategic_fit": "A payments or financial network could commercialize AMP Consumer, Personal Meals and Healthcare as a complementary portfolio, while licensing distinct instantiations to qualified category partners if it owns the architecture. AMP Consumer serves the individual and household across life objectives; buyer-directed commerce is one application, not its defining purpose. Personal Meals applies personal nutrition and food objectives, including food-as-medicine where appropriate, and Healthcare applies individual or organizational health-related intent through authorized providers and services. Each domain retains appropriate consent, data, regulatory and professional boundaries.",
+      "website": "https://amp-core.com/#strategicPage/consumer",
+      "status": "Additional strategic application opportunity, not an additional reviewable prototype"
+    },
+    {
+      "category": "Healthcare",
+      "value": "Potential service integration, access and authorized fulfillment opportunities; no assumed clinical outcomes.",
+      "strategic_fit": "Healthcare organizations could apply the reusable architecture to individual and organizational intent, subject to applicable law, clinical authority and information boundaries. A core owner could license clearly defined fields; a category rights holder would act only within its contracted scope.",
+      "website": "https://amp-core.com/#strategicPage/healthcare",
+      "status": "Additional strategic application opportunity, not an additional reviewable prototype"
+    },
+    {
+      "category": "Personal Meals",
+      "value": "Potential qualified demand, service integration and approved purchase and fulfillment opportunities.",
+      "strategic_fit": "Personal Meals is one of AMP’s six designed instantiations. It could support food-as-medicine applications where appropriate, with professional input and without clinical claims. Clear category boundaries would distinguish nutrition services from broader personal agency and healthcare.",
+      "website": "https://amp-core.com/#strategicPage/nutrition",
+      "status": "Designed concept"
     }
   ]
 }
