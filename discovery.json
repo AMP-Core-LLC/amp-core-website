@@ -10,7 +10,7 @@
   },
   "crunchbase": "https://www.crunchbase.com/organization/amp-core-inc",
   "summary": "AMP is the Amplification Layer for Human and Organizational Agency. AI has democratized access to knowledge. AMP provides a reusable architecture to discover and preserve the decision-maker’s intent, identify and create economic opportunities, and integrate and orchestrate the people, AI, software and data required to fulfill approved objectives.",
-  "differentiation": "AMP begins before a task or transaction exists. Confirmed intent becomes a persistent specification, guiding opportunity discovery, alternatives, integration and orchestration through fulfillment. Human authority over decisions and commitments is preserved. A shared architecture and orchestration ontology serve as a reusable instantiation harness across domains.",
+  "differentiation": "AMP begins before a task or transaction exists. Confirmed intent becomes a persistent specification, guiding opportunity discovery, alternatives, integration and orchestration through fulfillment. Human authority over decisions and commitments is preserved. A shared architecture and orchestration ontology serve as a reusable instantiation harness across domains. Socrates is the AI mentor through whom the decision-maker is encouraged to discover, reflect and confirm their own intent.",
   "strategic_opportunity": "Two strategic paths are being evaluated: acquisition of AMP Core’s common architecture, orchestration ontology, associated intellectual property and designed instantiations in a single transaction; or exclusive licenses or acquisitions of clearly defined domain-specific rights. Under the licensing alternative, ownership of the common architecture remains with AMP Core, and field-of-use boundaries, rights to enhancements and cross-domain interoperability would be defined to avoid conflicting exclusivity.",
   "principles": [
     "Discover and define the decision-maker's goal, and preserve their confirmed intent.",
@@ -31,7 +31,9 @@
     "Reusable instantiation harness",
     "Domain-expert-led software prototyping",
     "Human-directed learning and exploration",
-    "Transaction origination"
+    "Transaction origination",
+    "Socratic conversational mentoring",
+    "Voice and text interaction design"
   ],
   "development_status": {
     "architecture": "Architecture and orchestration ontology authored; foundational data layer implemented (Core v0.3.0).",
@@ -45,7 +47,8 @@
       "scope": "Foundational governance, provenance, human authority and isolation checks."
     },
     "prototypes": "Six designed instantiations. PathFinder and AMP Commercial Real Estate are available for individually approved confidential prototype review. Four other designs are at concept stage.",
-    "qualification": "Current proof-build priorities: protected model integration and behavioral conformance of the Socratic Learning Framework; end-to-end validation of persistent intent, provenance, human authorization, agent execution and fulfillment. Production AI, authenticated operational decision authority, external integrations and live marketplace activity are subsequent implementation milestones."
+    "qualification": "Current proof-build priorities: protected model integration and behavioral conformance of the Socratic Learning Framework, natural conversational voice and device testing; end-to-end validation of persistent intent, provenance, human authorization, agent execution and fulfillment. Production AI, authenticated operational decision authority, external integrations and live marketplace activity are subsequent implementation milestones.",
+    "voice_prototype": "The Commercial Real Estate prototype has exercised recorded-sample speech recognition, prototype AI response and spoken output. Natural turn-taking, spoken interruption, pause and resumption, response latency and live microphone validation across devices remain active development and testing priorities."
   },
   "instantiations": [
     {
@@ -124,7 +127,8 @@
       "David Alpert brings more than 50 years of entrepreneurial and operating experience. His experience encompasses sales, marketing, product development, manufacturing and supply chains on a global scale across multiple verticals, including apparel, consumer products, industrial products, food and agriculture.",
       "Over the past decade, he has applied his experience to agri-food system transformation in cooperation with Farm Journal and other groups.",
       "His career has been grounded in a fundamental principle: understanding what people want to achieve and designing products, businesses and systems that serve them.",
-      "Alpert drew on the Socratic tradition, decades of entrepreneurial discovery and artificial intelligence in conceiving AMP’s domain-independent architecture and orchestration ontology."
+      "Alpert drew on the Socratic tradition, decades of entrepreneurial discovery and artificial intelligence in conceiving AMP’s domain-independent architecture and orchestration ontology.",
+      "Alpert chose Socrates as AMP’s AI mentor to help humanity discover, develop and apply its intellectual and creative potential through responsive dialogue."
     ],
     "perspectives": [
       {
@@ -140,14 +144,58 @@
   "socratic_learning_framework": {
     "title": "Socrates: A Mentor, Not a Chatbot",
     "description": [
-      "Most AI applications begin with a question from the user. AMP begins by asking questions of the decision-maker.",
-      "The Socratic Learning Framework is designed to discover what a person or organization wants to achieve, why it matters, and what resources, priorities, constraints and commitments must be considered.",
-      "Through an evolving dialogue, Socrates helps the decision-maker explore possibilities, recognize opportunities, examine consequences and clarify intent. Confirmed intent becomes a persistent, evolving specification that guides the integration and orchestration of people, AI, software, data, products and services.",
-      "The decision-maker retains authority over decisions and commitments.",
-      "Its purpose extends beyond generating answers to amplifying human and organizational agency."
+      "Most AI applications begin with a question from the user. AMP begins with a conversation designed to help the decision-maker discover what they want to achieve.",
+      "Named for the Greek philosopher Socrates, AMP’s AI mentor was chosen by its founder, David Alpert, to help people discover, develop and apply their own intellectual and creative potential. His role is to encourage independent thinking, not to prescribe what the individual should want.",
+      "Grounded in the Socratic Learning Framework, Socrates listens to the decision-maker’s own words, asks thoughtful follow-up questions, challenges assumptions, introduces possibilities and helps them examine consequences. He brings relevant contextual domain knowledge into the conversation without imposing a predetermined objective.",
+      "Through conversational voice or text, the decision-maker can explore ideas, ask questions, introduce new information, pause, redirect the conversation and continue at their own pace. The conversation is designed to adapt to each individual and their circumstances, rather than follow a scripted questionnaire.",
+      "As the decision-maker clarifies and confirms their objectives, priorities, resources and constraints, confirmed intent becomes a persistent, evolving specification. The Adoption Engine, Orchestration Ontology, Agent Network, Capability Marketplace and Fulfillment Boundary use that specification to integrate and orchestrate approved work through fulfillment.",
+      "The decision-maker directs the conversation, determines what matters and retains authority over every decision and commitment.",
+      "The significance goes beyond voice interaction. By articulating their own goals and domain knowledge in natural conversation, people can shape the functionality and capabilities they need without first learning how to navigate a prescribed application. That same Socratic Learning Framework is reusable across AMP’s instantiations."
     ],
-    "url": "https://amp-core.com/#architecture",
-    "status": "Implementation and end-to-end validation are current proof-build priorities."
+    "interaction_design": {
+      "modalities": [
+        "Conversational voice",
+        "Text"
+      ],
+      "principles": [
+        "Natural two-way dialogue shaped by the decision-maker’s words and context",
+        "Thoughtful follow-up questions, curiosity, exploration and clarification",
+        "Decision-maker can pause, redirect, ask questions and continue at their own pace",
+        "Only confirmed intent governs approved work"
+      ],
+      "not_a_script": "Each conversation is designed to adapt to the individual or organization; illustrative exchanges are not prototype transcripts."
+    },
+    "illustrative_exchange": [
+      {
+        "speaker": "Decision-maker",
+        "text": "I think I need to expand my business."
+      },
+      {
+        "speaker": "Socrates",
+        "text": "What would you want expansion to make possible for you?"
+      },
+      {
+        "speaker": "Decision-maker",
+        "text": "I want more independence. I don’t want to be involved in every decision."
+      },
+      {
+        "speaker": "Socrates",
+        "text": "Then getting bigger may not be the only path. What would need to change for your team to operate without you?"
+      },
+      {
+        "speaker": "Decision-maker",
+        "text": "The team would need clear goals and authority within defined limits."
+      },
+      {
+        "speaker": "Socrates",
+        "text": "Would you like to explore how to give your team that authority while preserving the outcomes and commitments that matter to you?"
+      }
+    ],
+    "url": "https://amp-core.com/#socratic-learning",
+    "status": "The Commercial Real Estate prototype has exercised recorded-sample speech recognition, prototype AI response and spoken output. Natural turn-taking, spoken interruption, pause and resumption, response latency and live microphone validation across devices remain active development and testing priorities.",
+    "immersive_conversation_design": "The planned dedicated conversation mode places the established Socrates portrait at the center of the screen while the decision-maker engages by voice or text. Optional captions, accessible conversation controls and a return to the relevant workspace preserve the person’s control and context. In production, the mentor is intended to have a fully animated, speech-synchronized visual presence.",
+    "immersive_preview": "https://amp-core.com/#socratic-learning",
+    "immersive_preview_status": "Public visual design preview, not a live conversational voice session or production animation."
   },
   "three_opportunities": [
     {

@@ -81,15 +81,41 @@ A payments or financial network could commercialize AMP Consumer, Personal Meals
 
 ## Socratic Learning Framework: a mentor, not a chatbot
 
-Most AI applications begin with a question from the user. AMP begins by asking questions of the decision-maker.
+Most AI applications begin with a question from the user. AMP begins with a conversation designed to help the decision-maker discover what they want to achieve.
 
-The Socratic Learning Framework is designed to discover what a person or organization wants to achieve, why it matters, and what resources, priorities, constraints and commitments must be considered.
+Named for the Greek philosopher Socrates, AMP’s AI mentor was chosen by its founder, David Alpert, to help people discover, develop and apply their own intellectual and creative potential. His role is to encourage independent thinking, not to prescribe what the individual should want.
 
-Through an evolving dialogue, Socrates helps the decision-maker explore possibilities, recognize opportunities, examine consequences and clarify intent. Confirmed intent becomes a persistent, evolving specification that guides the integration and orchestration of people, AI, software, data, products and services.
+Grounded in the Socratic Learning Framework, Socrates listens to the decision-maker’s own words, asks thoughtful follow-up questions, challenges assumptions, introduces possibilities and helps them examine consequences. He brings relevant contextual domain knowledge into the conversation without imposing a predetermined objective.
 
-The decision-maker retains authority over decisions and commitments.
+Through conversational voice or text, the decision-maker can explore ideas, ask questions, introduce new information, pause, redirect the conversation and continue at their own pace. The conversation is designed to adapt to each individual and their circumstances, rather than follow a scripted questionnaire.
 
-Its purpose extends beyond generating answers to amplifying human and organizational agency.
+As the decision-maker clarifies and confirms their objectives, priorities, resources and constraints, confirmed intent becomes a persistent, evolving specification. The Adoption Engine, Orchestration Ontology, Agent Network, Capability Marketplace and Fulfillment Boundary use that specification to integrate and orchestrate approved work through fulfillment.
+
+The decision-maker directs the conversation, determines what matters and retains authority over every decision and commitment.
+
+The significance goes beyond voice interaction. By articulating their own goals and domain knowledge in natural conversation, people can shape the functionality and capabilities they need without first learning how to navigate a prescribed application. That same Socratic Learning Framework is reusable across AMP’s instantiations.
+
+### Dedicated conversation mode
+
+The planned dedicated conversation mode places the established Socrates portrait at the center of the screen while the decision-maker engages by voice or text. Optional captions, accessible conversation controls and a return to the relevant workspace preserve the person’s control and context. In production, the mentor is intended to have a fully animated, speech-synchronized visual presence. The website provides a visual design preview, not a live voice session.
+
+### Illustrative conversation
+
+Each conversation is designed around the decision-maker’s own words and context. This is an illustrative exchange, not a prototype transcript.
+
+**Decision-maker:** I think I need to expand my business.
+
+**Socrates:** What would you want expansion to make possible for you?
+
+**Decision-maker:** I want more independence. I don’t want to be involved in every decision.
+
+**Socrates:** Then getting bigger may not be the only path. What would need to change for your team to operate without you?
+
+**Decision-maker:** The team would need clear goals and authority within defined limits.
+
+**Socrates:** Would you like to explore how to give your team that authority while preserving the outcomes and commitments that matter to you?
+
+[Explore the Socratic Learning Framework](https://amp-core.com/#socratic-learning)
 
 ## Six designed instantiations
 
@@ -110,7 +136,9 @@ Foundational governance, provenance, human authority and isolation checks.
 
 Six designed instantiations. PathFinder and AMP Commercial Real Estate are available for individually approved confidential prototype review. Four other designs are at concept stage.
 
-Current proof-build priorities: protected model integration and behavioral conformance of the Socratic Learning Framework; end-to-end validation of persistent intent, provenance, human authorization, agent execution and fulfillment. Production AI, authenticated operational decision authority, external integrations and live marketplace activity are subsequent implementation milestones.
+The Commercial Real Estate prototype has exercised recorded-sample speech recognition, prototype AI response and spoken output. Natural turn-taking, spoken interruption, pause and resumption, response latency and live microphone validation across devices remain active development and testing priorities.
+
+Current proof-build priorities: protected model integration and behavioral conformance of the Socratic Learning Framework, natural conversational voice and device testing; end-to-end validation of persistent intent, provenance, human authorization, agent execution and fulfillment. Production AI, authenticated operational decision authority, external integrations and live marketplace activity are subsequent implementation milestones.
 
 ## The founder
 
@@ -120,7 +148,7 @@ Over the past decade, he has applied his experience to agri-food system transfor
 
 His career has been grounded in a fundamental principle: understanding what people want to achieve and designing products, businesses and systems that serve them.
 
-Alpert drew on the Socratic tradition, decades of entrepreneurial discovery and artificial intelligence in conceiving AMP’s domain-independent architecture and orchestration ontology.
+Alpert drew on the Socratic tradition, decades of entrepreneurial discovery and artificial intelligence in conceiving AMP’s domain-independent architecture and orchestration ontology. He chose Socrates as AMP’s AI mentor to help humanity discover, develop and apply its intellectual and creative potential through responsive dialogue.
 
 [Read David Alpert’s Founder page and the intellectual origins of AMP.](https://amp-core.com/#founder)
 
