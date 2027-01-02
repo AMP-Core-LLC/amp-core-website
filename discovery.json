@@ -94,7 +94,7 @@
     "Company database listing: https://www.crunchbase.com/organization/amp-core-inc",
     "Recorded foundational verification: Core v0.3.0, December 25, 2026 test environment."
   ],
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-02",
   "buyer_questions": [
     {
       "search_topic": "Enterprise AI orchestration",
@@ -194,8 +194,8 @@
     "url": "https://amp-core.com/#socratic-learning",
     "status": "The Commercial Real Estate prototype has exercised recorded-sample speech recognition, prototype AI response and spoken output. Natural turn-taking, spoken interruption, pause and resumption, response latency and live microphone validation across devices remain active development and testing priorities.",
     "immersive_conversation_design": "The planned dedicated conversation mode places the established Socrates portrait at the center of the screen while the decision-maker engages by voice or text. Optional captions, accessible conversation controls and a return to the relevant workspace preserve the person’s control and context. In production, the mentor is intended to have a fully animated, speech-synchronized visual presence.",
-    "immersive_preview": "https://amp-core.com/#socratic-learning",
-    "immersive_preview_status": "Public visual design preview, not a live conversational voice session or production animation."
+    "public_narrated_introduction": "https://amp-core.com/",
+    "public_narrated_introduction_status": "The public website opens with a narrated Socrates introduction using the established portrait and recorded voice; it links to the detailed Socratic Learning Framework. The narration is an introduction, distinct from the two-way voice and text experience in AMP instantiations."
   },
   "three_opportunities": [
     {

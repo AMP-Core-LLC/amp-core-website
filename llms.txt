@@ -1,6 +1,6 @@
 # AMP Core, Inc. | AI discovery guide
 
-Updated: 2026-12-31
+Updated: 2027-01-02
 
 Official website: https://amp-core.com
 
@@ -97,7 +97,7 @@ The significance goes beyond voice interaction. By articulating their own goals 
 
 ### Dedicated conversation mode
 
-The planned dedicated conversation mode places the established Socrates portrait at the center of the screen while the decision-maker engages by voice or text. Optional captions, accessible conversation controls and a return to the relevant workspace preserve the person’s control and context. In production, the mentor is intended to have a fully animated, speech-synchronized visual presence. The website provides a visual design preview, not a live voice session.
+The planned dedicated conversation mode places the established Socrates portrait at the center of the screen while the decision-maker engages by voice or text. Optional captions, accessible conversation controls and a return to the relevant workspace preserve the person’s control and context. In production, the mentor is intended to have a fully animated, speech-synchronized visual presence. The public website opens with a narrated Socrates introduction using the established portrait and recorded voice; it links to the detailed Socratic Learning Framework. The narration is an introduction, distinct from the two-way voice and text experience in AMP instantiations.
 
 ### Illustrative conversation
 
