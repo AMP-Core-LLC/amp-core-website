@@ -11,7 +11,7 @@
   "crunchbase": "https://www.crunchbase.com/organization/amp-core-inc",
   "summary": "AMP is the Amplification Layer for Human and Organizational Agency. AI has democratized access to knowledge. AMP provides a reusable architecture to discover and preserve the decision-maker’s intent, identify and create economic opportunities, and integrate and orchestrate the people, AI, software and data required to fulfill approved objectives.",
   "differentiation": "AMP begins before a task or transaction exists. Confirmed intent becomes a persistent specification, guiding opportunity discovery, alternatives, integration and orchestration through fulfillment. Human authority over decisions and commitments is preserved. A shared architecture and orchestration ontology serve as a reusable instantiation harness across domains. Socrates is the AI mentor through whom the decision-maker is encouraged to discover, reflect and confirm their own intent.",
-  "strategic_opportunity": "Two strategic paths are being evaluated: acquisition of AMP Core’s common architecture, orchestration ontology, associated intellectual property and designed instantiations in a single transaction; or exclusive licenses or acquisitions of clearly defined domain-specific rights. Under the licensing alternative, ownership of the common architecture remains with AMP Core, and field-of-use boundaries, rights to enhancements and cross-domain interoperability would be defined to avoid conflicting exclusivity.",
+  "strategic_opportunity": "Two strategic paths are being evaluated: acquisition of AMP Core’s common architecture, orchestration ontology, associated intellectual property and interactive prototypes in a single transaction; or exclusive licenses or acquisitions of clearly defined domain-specific rights. Under the licensing alternative, ownership of the common architecture remains with AMP Core, and field-of-use boundaries, rights to enhancements and cross-domain interoperability would be defined to avoid conflicting exclusivity.",
   "principles": [
     "Discover and define the decision-maker's goal, and preserve their confirmed intent.",
     "Integrate relevant people, AI, software and data.",
@@ -36,7 +36,7 @@
     "Voice and text interaction design"
   ],
   "development_status": {
-    "architecture": "Architecture and orchestration ontology authored; foundational data layer implemented (Core v0.3.0).",
+    "architecture": "Architecture and orchestration ontology codified; foundational data layer implemented (Core v0.3.0); six interactive prototypes built.",
     "foundational_verification": {
       "date": "2026-12-25",
       "core_version": "0.3.0",
@@ -46,46 +46,67 @@
       "environment": "Disposable test environment; core service foundation and protected journal verification completed on synthetic fixtures.",
       "scope": "Foundational governance, provenance, human authority and isolation checks."
     },
-    "prototypes": "Six designed instantiations. PathFinder and AMP Commercial Real Estate are available for individually approved confidential prototype review. Four other designs are at concept stage.",
-    "qualification": "Current proof-build priorities: protected model integration and behavioral conformance of the Socratic Learning Framework, natural conversational voice and device testing; end-to-end validation of persistent intent, provenance, human authorization, agent execution and fulfillment. Production AI, authenticated operational decision authority, external integrations and live marketplace activity are subsequent implementation milestones.",
-    "voice_prototype": "The Commercial Real Estate prototype has exercised recorded-sample speech recognition, prototype AI response and spoken output. Natural turn-taking, spoken interruption, pause and resumption, response latency and live microphone validation across devices remain active development and testing priorities."
+    "prototypes": "Six interactive prototypes have been built across distinct domains. PathFinder and AMP Commercial Real Estate are currently available for individually approved confidential prototype review.",
+    "qualification": "The next phase of AMP’s development focuses on advancing Socrates’ ability to exercise judgment, adapt mentorship to the uniqueness of each individual and help people develop their own judgment. The product specification for this capability has been completed. Current development priorities: Research, develop and validate domain judgment and mentorship judgment across instantiations, including adapting to different levels of expertise and learning from experienced practitioners’ insights and corrections. Evaluate protected AI model integration and behavioral conformance; refine conversational voice, including natural turn-taking, interruption, pause and resumption, response latency and live microphone validation across devices. Validate end-to-end preservation of confirmed intent with provenance, separate human authorization, agent execution and fulfillment. Advance toward production AI, authenticated decision authority, operational integrations and live marketplace fulfillment.",
+    "voice_prototype": "Voice-enabled Socratic conversation has been integrated into the Commercial Real Estate prototype, with recorded-sample speech recognition, AI responses and spoken output exercised. Natural turn-taking, spoken interruption, pause and resumption, response latency and live microphone validation across devices remain active development and testing priorities.",
+    "interactive_prototypes_built": 6,
+    "confidential_review_available": [
+      "PathFinder",
+      "AMP Commercial Real Estate"
+    ],
+    "judgment_and_adaptive_mentorship_specification": {
+      "status": "Completed product specification",
+      "next_phase": "Research, development and validation of domain judgment and mentorship judgment across instantiations"
+    },
+    "current_development_priorities": [
+      "Research, develop and validate domain judgment and mentorship judgment across instantiations, including adapting to different levels of expertise and learning from experienced practitioners’ insights and corrections.",
+      "Evaluate protected AI model integration and behavioral conformance; refine conversational voice, including natural turn-taking, interruption, pause and resumption, response latency and live microphone validation across devices.",
+      "Validate end-to-end preservation of confirmed intent with provenance, separate human authorization, agent execution and fulfillment.",
+      "Advance toward production AI, authenticated decision authority, operational integrations and live marketplace fulfillment."
+    ]
   },
   "instantiations": [
     {
       "name": "PathFinder",
       "sector": "Agriculture",
       "concept": "Producer-led opportunity discovery and integration of farm information, advisers, products and services.",
-      "review_status": "Confidential prototype review by individual approval"
+      "review_status": "Confidential prototype review by individual approval",
+      "development_status": "Interactive prototype developed"
     },
     {
       "name": "QDX Qualified Device Exchange",
       "sector": "Utilities and industrial systems",
       "concept": "Connecting relevant industrial devices, service participants and information to authorized operational objectives.",
-      "review_status": "Designed concept"
+      "review_status": "Not currently offered through the website for individual review",
+      "development_status": "Interactive prototype developed"
     },
     {
       "name": "Personal Meals",
       "sector": "Food and nutrition",
       "concept": "Personal food and nutrition objectives, relevant alternatives and approved service fulfillment, including food-as-medicine applications where appropriate.",
-      "review_status": "Designed concept"
+      "review_status": "Not currently offered through the website for individual review",
+      "development_status": "Interactive prototype developed"
     },
     {
       "name": "Importisys",
       "sector": "Global trade",
       "concept": "Integrating trade participants, information and authorized workflows.",
-      "review_status": "Designed concept"
+      "review_status": "Not currently offered through the website for individual review",
+      "development_status": "Interactive prototype developed"
     },
     {
       "name": "Plum",
       "sector": "Buyer-to-factory commerce",
       "concept": "Connect buyers directly with manufacturers across consumer product categories, compare alternatives and orchestrate approved fulfillment.",
-      "review_status": "Designed concept"
+      "review_status": "Not currently offered through the website for individual review",
+      "development_status": "Interactive prototype developed"
     },
     {
       "name": "AMP Commercial Real Estate",
       "sector": "Commercial real estate",
       "concept": "Broker and client-led opportunity creation and qualification before a transaction exists, transaction design and approved integration and orchestration through execution.",
-      "review_status": "Confidential prototype review by individual approval"
+      "review_status": "Confidential prototype review by individual approval",
+      "development_status": "Interactive prototype developed"
     }
   ],
   "disclosure_boundary": "Nonconfidential strategic discovery materials. Qualified acquirers and category licensees may request confidential review of relevant architecture, ontology, source code, data models, implementation materials and intellectual property.",
@@ -128,7 +149,8 @@
       "Over the past decade, he has applied his experience to agri-food system transformation in cooperation with Farm Journal and other groups.",
       "His career has been grounded in a fundamental principle: understanding what people want to achieve and designing products, businesses and systems that serve them.",
       "Alpert drew on the Socratic tradition, decades of entrepreneurial discovery and artificial intelligence in conceiving AMP’s domain-independent architecture and orchestration ontology.",
-      "Alpert chose Socrates as AMP’s AI mentor to help humanity discover, develop and apply its intellectual and creative potential through responsive dialogue."
+      "Alpert chose Socrates as AMP’s AI mentor to help humanity discover, develop and apply its intellectual and creative potential through responsive dialogue.",
+      "His work has produced an implemented core and six interactive prototypes demonstrating how one underlying architecture can amplify human and organizational agency across vastly different domains."
     ],
     "perspectives": [
       {
@@ -146,9 +168,17 @@
     "description": [
       "Most AI applications begin with a question from the user. AMP begins with a conversation designed to help the decision-maker discover what they want to achieve.",
       "Named for the Greek philosopher Socrates, AMP’s AI mentor was chosen by its founder, David Alpert, to help people discover, develop and apply their own intellectual and creative potential. His role is to encourage independent thinking, not to prescribe what the individual should want.",
-      "Grounded in the Socratic Learning Framework, Socrates listens to the decision-maker’s own words, asks thoughtful follow-up questions, challenges assumptions, introduces possibilities and helps them examine consequences. He brings relevant contextual domain knowledge into the conversation without imposing a predetermined objective.",
+      "To serve as an effective mentor, Socrates must exercise both domain judgment and mentorship judgment. The purpose of this judgment is to develop the decision-maker’s own capabilities, not to make decisions on their behalf.",
+      "Domain judgment: Understand how experienced practitioners apply contextual knowledge to recognize and create opportunities, evaluate alternatives and consequences, and determine where to invest their time and resources.",
+      "Mentorship judgment: Determine which questions to ask, when to challenge assumptions, when to introduce possibilities and when to help the individual examine consequences, adapting to each individual’s knowledge and experience.",
+      "The Socratic Learning Framework is designed to develop an evolving understanding of each individual’s knowledge, experience, capabilities and aspirations.",
+      "For someone entering an unfamiliar domain, Socrates serves as a mentor who stimulates curiosity, develops contextual understanding and helps the individual acquire the knowledge and judgment necessary to make informed decisions.",
+      "For an experienced practitioner, Socrates engages at a different level. He draws upon their expertise, challenges assumptions, expands their frame of reference, identifies overlooked opportunities and helps them apply their knowledge and experience in new ways. He also learns from their insights and corrections.",
+      "In both cases, the purpose is the same: to help individuals discover, develop and apply their intellectual and creative potential while retaining authority over their decisions.",
+      "Socrates must adapt to the individual, rather than require the individual to adapt to Socrates.",
+      "Socrates listens to the decision-maker’s own words and brings relevant contextual domain knowledge into the conversation without imposing a predetermined objective.",
       "Through conversational voice or text, the decision-maker can explore ideas, ask questions, introduce new information, pause, redirect the conversation and continue at their own pace. The conversation is designed to adapt to each individual and their circumstances, rather than follow a scripted questionnaire.",
-      "As the decision-maker clarifies and confirms their objectives, priorities, resources and constraints, confirmed intent becomes a persistent, evolving specification. The Adoption Engine, Orchestration Ontology, Agent Network, Capability Marketplace and Fulfillment Boundary use that specification to integrate and orchestrate approved work through fulfillment.",
+      "As the decision-maker clarifies and confirms their objectives, priorities, resources and constraints, confirmed intent is preserved in a persistent, evolving Specification Roadmap. The Adoption Engine, Orchestration Ontology, Agent Network, Capability Marketplace and Fulfillment Boundary use that roadmap to integrate and orchestrate approved work through fulfillment.",
       "The decision-maker directs the conversation, determines what matters and retains authority over every decision and commitment.",
       "The significance goes beyond voice interaction. By articulating their own goals and domain knowledge in natural conversation, people can shape the functionality and capabilities they need without first learning how to navigate a prescribed application. That same Socratic Learning Framework is reusable across AMP’s instantiations."
     ],
@@ -161,9 +191,12 @@
         "Natural two-way dialogue shaped by the decision-maker’s words and context",
         "Thoughtful follow-up questions, curiosity, exploration and clarification",
         "Decision-maker can pause, redirect, ask questions and continue at their own pace",
-        "Only confirmed intent governs approved work"
+        "Only confirmed intent governs approved work",
+        "Mentorship adapts to the individual’s evolving knowledge, experience, capabilities and aspirations",
+        "Beginners develop contextual understanding and judgment; experienced practitioners are challenged to apply and extend their expertise",
+        "Domain judgment and mentorship judgment are architectural requirements; the decision-maker retains authority"
       ],
-      "not_a_script": "Each conversation is designed to adapt to the individual or organization; illustrative exchanges are not prototype transcripts."
+      "not_a_script": "Each conversation is designed to adapt to the individual or organization; the illustrative intent-discovery exchange is not a prototype transcript or validation of mentorship judgment."
     },
     "illustrative_exchange": [
       {
@@ -192,10 +225,20 @@
       }
     ],
     "url": "https://amp-core.com/#socratic-learning",
-    "status": "The Commercial Real Estate prototype has exercised recorded-sample speech recognition, prototype AI response and spoken output. Natural turn-taking, spoken interruption, pause and resumption, response latency and live microphone validation across devices remain active development and testing priorities.",
+    "status": "Voice-enabled Socratic conversation has been integrated into the Commercial Real Estate prototype, with recorded-sample speech recognition, AI responses and spoken output exercised. Natural turn-taking, spoken interruption, pause and resumption, response latency and live microphone validation across devices remain active development and testing priorities. The product specification for Socrates’ judgment and adaptive mentorship has been completed. Research, implementation and validation of these capabilities are the next phase across AMP instantiations.",
     "immersive_conversation_design": "The planned dedicated conversation mode places the established Socrates portrait at the center of the screen while the decision-maker engages by voice or text. Optional captions, accessible conversation controls and a return to the relevant workspace preserve the person’s control and context. In production, the mentor is intended to have a fully animated, speech-synchronized visual presence.",
     "public_narrated_introduction": "https://amp-core.com/",
-    "public_narrated_introduction_status": "The public website opens with a narrated Socrates introduction using the established portrait and recorded voice; it links to the detailed Socratic Learning Framework. The narration is an introduction, distinct from the two-way voice and text experience in AMP instantiations."
+    "public_narrated_introduction_status": "The public website opens with a narrated Socrates introduction using the established portrait and recorded voice; it links to the detailed Socratic Learning Framework. The narration is an introduction, distinct from the two-way voice and text experience in AMP instantiations.",
+    "mentorship_design": {
+      "adaptation": "The Socratic Learning Framework is designed to develop an evolving understanding of each individual’s knowledge, experience, capabilities and aspirations.",
+      "entering_an_unfamiliar_domain": "For someone entering an unfamiliar domain, Socrates serves as a mentor who stimulates curiosity, develops contextual understanding and helps the individual acquire the knowledge and judgment necessary to make informed decisions.",
+      "experienced_practitioner": "For an experienced practitioner, Socrates engages at a different level. He draws upon their expertise, challenges assumptions, expands their frame of reference, identifies overlooked opportunities and helps them apply their knowledge and experience in new ways. He also learns from their insights and corrections.",
+      "agency": "In both cases, the purpose is the same: to help individuals discover, develop and apply their intellectual and creative potential while retaining authority over their decisions.",
+      "judgment_requirement": "To serve as an effective mentor, Socrates must exercise both domain judgment and mentorship judgment. The purpose of this judgment is to develop the decision-maker’s own capabilities, not to make decisions on their behalf.",
+      "development_status": "The product specification for Socrates’ judgment and adaptive mentorship has been completed. Research, implementation and validation of these capabilities are the next phase across AMP instantiations.",
+      "domain_judgment": "Understand how experienced practitioners apply contextual knowledge to recognize and create opportunities, evaluate alternatives and consequences, and determine where to invest their time and resources.",
+      "mentorship_judgment": "Determine which questions to ask, when to challenge assumptions, when to introduce possibilities and when to help the individual examine consequences, adapting to each individual’s knowledge and experience."
+    }
   },
   "three_opportunities": [
     {
@@ -218,7 +261,7 @@
     "variable": "Contextual knowledge, conditions and nuances of each domain inform its application. Domain intelligence and operational functionality change; the governing architecture does not.",
     "development": "AMP is designed to give people who understand a domain the ability to create software without being software engineers. The architecture transforms the domain expertise they provide into a functional prototype. Engineering shifts from designing software from the ground up to quality control, validation and production readiness.",
     "economics": "The approach reduces the investment required to create domain-specific prototypes by reusing the architectural foundation.",
-    "evidence": "AMP was designed by an entrepreneur, not a software engineer. The six designed instantiations illustrate how one architecture can be applied to distinctly different domains."
+    "evidence": "AMP was designed by an entrepreneur, not a software engineer. Six interactive prototypes built by the founder demonstrate how one architecture can be applied to distinctly different domains."
   },
   "strategic_acquirer_fit": [
     {
@@ -287,7 +330,7 @@
   "strategic_transaction_alternatives": [
     {
       "path": "Core architecture acquisition",
-      "scope": "Common architecture, orchestration ontology, associated IP and designed instantiations in a single transaction; directly commercialize selected domains and license others."
+      "scope": "Common architecture, orchestration ontology, associated IP and interactive prototypes in a single transaction; directly commercialize selected domains and license others."
     },
     {
       "path": "Exclusive category rights",
@@ -302,28 +345,28 @@
       "value": "Qualified opportunity origination, client-led services and repeatable transaction integration and orchestration.",
       "strategic_fit": "A commercial real estate services firm can apply its market intelligence, broker network, portfolio and occupier relationships through AMP’s industry-specific orchestration layer. The opportunity is to own the CRE instantiation or obtain exclusive CRE category rights, while using existing software selectively and creating client-specific functionality around intent.",
       "website": "https://amp-core.com/#strategicPage/services",
-      "status": "Designed instantiation; confidential prototype review by individual approval"
+      "status": "Interactive prototype; confidential review by individual approval"
     },
     {
       "category": "AMP Consumer",
       "value": "Potential personal services, marketplace, integration and eligible payments opportunities.",
       "strategic_fit": "A payments or financial network could commercialize AMP Consumer, Personal Meals and Healthcare as a complementary portfolio, while licensing distinct instantiations to qualified category partners if it owns the architecture. AMP Consumer serves the individual and household across life objectives; buyer-directed commerce is one application, not its defining purpose. Personal Meals applies personal nutrition and food objectives, including food-as-medicine where appropriate, and Healthcare applies individual or organizational health-related intent through authorized providers and services. Each domain retains appropriate consent, data, regulatory and professional boundaries.",
       "website": "https://amp-core.com/#strategicPage/consumer",
-      "status": "Additional strategic application opportunity, not an additional reviewable prototype"
+      "status": "Additional strategic application opportunity, separate from the six prototypes"
     },
     {
       "category": "Healthcare",
       "value": "Potential service integration, access and authorized fulfillment opportunities; no assumed clinical outcomes.",
       "strategic_fit": "Healthcare organizations could apply the reusable architecture to individual and organizational intent, subject to applicable law, clinical authority and information boundaries. A core owner could license clearly defined fields; a category rights holder would act only within its contracted scope.",
       "website": "https://amp-core.com/#strategicPage/healthcare",
-      "status": "Additional strategic application opportunity, not an additional reviewable prototype"
+      "status": "Additional strategic application opportunity, separate from the six prototypes"
     },
     {
       "category": "Personal Meals",
       "value": "Potential qualified demand, service integration and approved purchase and fulfillment opportunities.",
-      "strategic_fit": "Personal Meals is one of AMP’s six designed instantiations. It could support food-as-medicine applications where appropriate, with professional input and without clinical claims. Clear category boundaries would distinguish nutrition services from broader personal agency and healthcare.",
+      "strategic_fit": "Personal Meals is one of AMP’s six interactive prototypes. It could support food-as-medicine applications where appropriate, with professional input and without clinical claims. Clear category boundaries would distinguish nutrition services from broader personal agency and healthcare.",
       "website": "https://amp-core.com/#strategicPage/nutrition",
-      "status": "Designed concept"
+      "status": "Interactive prototype developed"
     }
   ]
 }
